@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: pm25_predictor
+Version: 0.1
+Summary: PM2.5 prediction package
+Author: Your Name
+Requires-Python: >=3.8
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: joblib
